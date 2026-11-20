@@ -1,0 +1,437 @@
+[
+ {
+  "id": "balcao_simples_50cm_x_100cm",
+  "nome": "Balcao simples 50cm x 100cm",
+  "categoria": "balcao",
+  "L": 0.5,
+  "P": 0.561,
+  "A": 0.951,
+  "tris": 25532,
+  "arquivo": "glb/balcao_simples_50cm_x_100cm.glb"
+ },
+ {
+  "id": "balcao_vitrine_150cm_x_100cm",
+  "nome": "Balcao vitrine 150cm x 100cm",
+  "categoria": "balcao",
+  "L": 1.5,
+  "P": 0.5,
+  "A": 0.951,
+  "tris": 84,
+  "arquivo": "glb/balcao_vitrine_150cm_x_100cm.glb"
+ },
+ {
+  "id": "banqueta_charles_eames_ferro_1_branca",
+  "nome": "Banqueta Charles Eames ferro 1 Branca",
+  "categoria": "banqueta",
+  "L": 0.523,
+  "P": 0.537,
+  "A": 1.15,
+  "tris": 30531,
+  "arquivo": "glb/banqueta_charles_eames_ferro_1_branca.glb"
+ },
+ {
+  "id": "banqueta_charles_eames_ferro_1_preta",
+  "nome": "Banqueta Charles Eames ferro 1 Preta",
+  "categoria": "banqueta",
+  "L": 0.523,
+  "P": 0.537,
+  "A": 1.15,
+  "tris": 30466,
+  "arquivo": "glb/banqueta_charles_eames_ferro_1_preta.glb"
+ },
+ {
+  "id": "banqueta_charles_eames_ferro_1_transparente",
+  "nome": "Banqueta Charles Eames ferro 1 Transparente",
+  "categoria": "banqueta",
+  "L": 0.523,
+  "P": 0.537,
+  "A": 1.15,
+  "tris": 30574,
+  "arquivo": "glb/banqueta_charles_eames_ferro_1_transparente.glb"
+ },
+ {
+  "id": "banqueta_italia_branca",
+  "nome": "Banqueta Itália Branca",
+  "categoria": "banqueta",
+  "L": 0.532,
+  "P": 0.524,
+  "A": 1.212,
+  "tris": 15880,
+  "arquivo": "glb/banqueta_italia_branca.glb"
+ },
+ {
+  "id": "banqueta_lem",
+  "nome": "Banqueta Lem",
+  "categoria": "banqueta",
+  "L": 0.388,
+  "P": 0.396,
+  "A": 0.848,
+  "tris": 34864,
+  "arquivo": "glb/banqueta_lem.glb"
+ },
+ {
+  "id": "banqueta_onda",
+  "nome": "Banqueta Onda",
+  "categoria": "banqueta",
+  "L": 0.384,
+  "P": 0.384,
+  "A": 0.848,
+  "tris": 7838,
+  "arquivo": "glb/banqueta_onda.glb"
+ },
+ {
+  "id": "cadeira_eames_dar_branca",
+  "nome": "Cadeira Eames DAR Branca",
+  "categoria": "cadeira",
+  "L": 0.617,
+  "P": 0.551,
+  "A": 0.84,
+  "tris": 27438,
+  "arquivo": "glb/cadeira_eames_dar_branca.glb"
+ },
+ {
+  "id": "cadeira_eames_dar_preta",
+  "nome": "Cadeira Eames DAR Preta",
+  "categoria": "cadeira",
+  "L": 0.617,
+  "P": 0.551,
+  "A": 0.84,
+  "tris": 27504,
+  "arquivo": "glb/cadeira_eames_dar_preta.glb"
+ },
+ {
+  "id": "cadeira_eames_dar_transparente",
+  "nome": "Cadeira Eames DAR Transparente",
+  "categoria": "cadeira",
+  "L": 0.617,
+  "P": 0.551,
+  "A": 0.84,
+  "tris": 27510,
+  "arquivo": "glb/cadeira_eames_dar_transparente.glb"
+ },
+ {
+  "id": "cadeira_eames_dsw_branca",
+  "nome": "Cadeira Eames DSW Branca",
+  "categoria": "cadeira",
+  "L": 0.446,
+  "P": 0.56,
+  "A": 0.848,
+  "tris": 19311,
+  "arquivo": "glb/cadeira_eames_dsw_branca.glb"
+ },
+ {
+  "id": "cadeira_eames_com_braco_branca",
+  "nome": "Cadeira Eames com Braço Branca",
+  "categoria": "cadeira",
+  "L": 0.628,
+  "P": 0.572,
+  "A": 0.831,
+  "tris": 15556,
+  "arquivo": "glb/cadeira_eames_com_braco_branca.glb"
+ },
+ {
+  "id": "cadeira_eames_com_braco_preta",
+  "nome": "Cadeira Eames com Braço Preta",
+  "categoria": "cadeira",
+  "L": 0.628,
+  "P": 0.572,
+  "A": 0.836,
+  "tris": 15801,
+  "arquivo": "glb/cadeira_eames_com_braco_preta.glb"
+ },
+ {
+  "id": "cadeira_eames_com_braco_transparente",
+  "nome": "Cadeira Eames com Braço Transparente",
+  "categoria": "cadeira",
+  "L": 0.628,
+  "P": 0.572,
+  "A": 0.836,
+  "tris": 15748,
+  "arquivo": "glb/cadeira_eames_com_braco_transparente.glb"
+ },
+ {
+  "id": "cadeira_panton_branca",
+  "nome": "Cadeira Panton Branca",
+  "categoria": "cadeira",
+  "L": 0.483,
+  "P": 0.572,
+  "A": 0.831,
+  "tris": 49355,
+  "arquivo": "glb/cadeira_panton_branca.glb"
+ },
+ {
+  "id": "cadeira_panton_preta",
+  "nome": "Cadeira Panton Preta",
+  "categoria": "cadeira",
+  "L": 0.483,
+  "P": 0.572,
+  "A": 0.831,
+  "tris": 49355,
+  "arquivo": "glb/cadeira_panton_preta.glb"
+ },
+ {
+  "id": "cadeira_panton_transparente",
+  "nome": "Cadeira Panton Transparente",
+  "categoria": "cadeira",
+  "L": 0.483,
+  "P": 0.572,
+  "A": 0.831,
+  "tris": 49355,
+  "arquivo": "glb/cadeira_panton_transparente.glb"
+ },
+ {
+  "id": "cadeira_tulip_branca",
+  "nome": "Cadeira Tulip Branca",
+  "categoria": "cadeira",
+  "L": 0.487,
+  "P": 0.579,
+  "A": 0.864,
+  "tris": 18126,
+  "arquivo": "glb/cadeira_tulip_branca.glb"
+ },
+ {
+  "id": "cadeira_tulip_preta",
+  "nome": "Cadeira Tulip Preta",
+  "categoria": "cadeira",
+  "L": 0.496,
+  "P": 0.569,
+  "A": 0.823,
+  "tris": 23064,
+  "arquivo": "glb/cadeira_tulip_preta.glb"
+ },
+ {
+  "id": "cadeira_tulip_transparente",
+  "nome": "Cadeira Tulip Transparente",
+  "categoria": "cadeira",
+  "L": 0.496,
+  "P": 0.569,
+  "A": 0.823,
+  "tris": 23032,
+  "arquivo": "glb/cadeira_tulip_transparente.glb"
+ },
+ {
+  "id": "mesa_bistro_tulip",
+  "nome": "Mesa Bistrô Tulip",
+  "categoria": "mesa",
+  "L": 0.698,
+  "P": 0.698,
+  "A": 1.026,
+  "tris": 1080,
+  "arquivo": "glb/mesa_bistro_tulip.glb"
+ },
+ {
+  "id": "mesa_vidro_reuniao",
+  "nome": "Mesa vidro reunião",
+  "categoria": "mesa",
+  "L": 1.394,
+  "P": 0.798,
+  "A": 1.038,
+  "tris": 56576,
+  "arquivo": "glb/mesa_vidro_reuniao.glb"
+ },
+ {
+  "id": "poltrona_swan",
+  "nome": "Poltrona Swan",
+  "categoria": "poltrona",
+  "L": 0.731,
+  "P": 0.721,
+  "A": 0.746,
+  "tris": 30730,
+  "arquivo": "glb/poltrona_swan.glb"
+ },
+ {
+  "id": "porta_70cm_x_210cm",
+  "nome": "Porta 70cm x 210cm",
+  "categoria": "porta",
+  "L": 0.759,
+  "P": 0.129,
+  "A": 2.099,
+  "tris": 7662,
+  "arquivo": "glb/porta_70cm_x_210cm.glb"
+ },
+ {
+  "id": "puff_quadrado",
+  "nome": "Puff Quadrado",
+  "categoria": "puff",
+  "L": 0.45,
+  "P": 0.451,
+  "A": 0.459,
+  "tris": 31152,
+  "arquivo": "glb/puff_quadrado.glb"
+ },
+ {
+  "id": "puff_redondo",
+  "nome": "Puff Redondo",
+  "categoria": "puff",
+  "L": 0.46,
+  "P": 0.461,
+  "A": 0.466,
+  "tris": 496,
+  "arquivo": "glb/puff_redondo.glb"
+ },
+ {
+  "id": "sofa_le_corbusier_lc3_preto_2_lugares",
+  "nome": "Sofá Le Corbusier LC3 Preto 2 Lugares",
+  "categoria": "sofa",
+  "L": 1.5,
+  "P": 0.861,
+  "A": 0.736,
+  "tris": 37726,
+  "arquivo": "glb/sofa_le_corbusier_lc3_preto_2_lugares.glb"
+ },
+ {
+  "id": "sofa_le_corbusier_lc3_preto_3_lugares",
+  "nome": "Sofá Le Corbusier LC3 Preto 3 Lugares",
+  "categoria": "sofa",
+  "L": 2.078,
+  "P": 0.861,
+  "A": 0.736,
+  "tris": 37108,
+  "arquivo": "glb/sofa_le_corbusier_lc3_preto_3_lugares.glb"
+ },
+ {
+  "id": "spot_de_teto",
+  "nome": "Spot de Teto",
+  "categoria": "iluminacao",
+  "L": 0.143,
+  "P": 0.143,
+  "A": 0.033,
+  "tris": 2961,
+  "arquivo": "glb/spot_de_teto.glb"
+ },
+ {
+  "id": "spot_de_braco",
+  "nome": "Spot de braço",
+  "categoria": "iluminacao",
+  "L": 0.176,
+  "P": 0.38,
+  "A": 0.277,
+  "tris": 2358,
+  "arquivo": "glb/spot_de_braco.glb"
+ },
+ {
+  "id": "totem_horizontal",
+  "nome": "Totem horizontal",
+  "categoria": "totem",
+  "L": 0.923,
+  "P": 0.535,
+  "A": 1.238,
+  "tris": 8751,
+  "arquivo": "glb/totem_horizontal.glb"
+ },
+ {
+  "id": "balcao_porta_e_tranca_simples_100cm_x100cm",
+  "nome": "balcao porta e tranca simples 100cm x100cm",
+  "categoria": "balcao",
+  "L": 1.002,
+  "P": 0.561,
+  "A": 0.951,
+  "tris": 29885,
+  "arquivo": "glb/balcao_porta_e_tranca_simples_100cm_x100cm.glb"
+ },
+ {
+  "id": "balcao_porta_e_tranca_fita_led_100cm_x100cm",
+  "nome": "balcao porta e tranca+ fita led 100cm x100cm",
+  "categoria": "balcao",
+  "L": 1.002,
+  "P": 0.561,
+  "A": 0.951,
+  "tris": 30274,
+  "arquivo": "glb/balcao_porta_e_tranca_fita_led_100cm_x100cm.glb"
+ },
+ {
+  "id": "balcao_simples_com_fita_led",
+  "nome": "balcao simples com fita led",
+  "categoria": "balcao",
+  "L": 1.067,
+  "P": 0.55,
+  "A": 1.001,
+  "tris": 132,
+  "arquivo": "glb/balcao_simples_com_fita_led.glb"
+ },
+ {
+  "id": "balcao_trofeu",
+  "nome": "balcao trofeu",
+  "categoria": "balcao",
+  "L": 0.5,
+  "P": 0.5,
+  "A": 1.404,
+  "tris": 24,
+  "arquivo": "glb/balcao_trofeu.glb"
+ },
+ {
+  "id": "banqueta_alta_cassia",
+  "nome": "banqueta alta cassia",
+  "categoria": "banqueta",
+  "L": 0.473,
+  "P": 0.529,
+  "A": 0.844,
+  "tris": 78041,
+  "arquivo": "glb/banqueta_alta_cassia.glb"
+ },
+ {
+  "id": "porta_folder",
+  "nome": "porta folder",
+  "categoria": "porta",
+  "L": 0.331,
+  "P": 0.473,
+  "A": 1.209,
+  "tris": 6724,
+  "arquivo": "glb/porta_folder.glb"
+ },
+ {
+  "id": "mesa_vidro_redonda_base_x",
+  "nome": "Mesa redonda vidro base X cromada",
+  "categoria": "mesa",
+  "L": 1.211,
+  "P": 1.211,
+  "A": 0.726,
+  "tris": 5180,
+  "arquivo": "glb/mesa_vidro_redonda_base_x.glb",
+  "origem": "mesa 01.glb",
+  "frente_local": "sem frente (simetrica)",
+  "materiais": {
+   "0": "cromado",
+   "1": "cromado",
+   "2": "cromado",
+   "3": "vidro (tampo D121 refeito limpo)",
+   "4": "cromado"
+  },
+  "uso": "4 cadeiras DSW a 0,82 m do centro (a 45°)"
+ },
+ {
+  "id": "mesa_bistro_alta_vidro_base_x",
+  "nome": "Mesa bistrô alta vidro base X cromada",
+  "categoria": "mesa",
+  "L": 0.699,
+  "P": 0.699,
+  "A": 1.058,
+  "tris": 8348,
+  "arquivo": "glb/mesa_bistro_alta_vidro_base_x.glb",
+  "origem": "bistro alta.glb",
+  "frente_local": "sem frente (simetrica)",
+  "materiais": {
+   "0": "cromado",
+   "1": "cromado",
+   "2": "vidro (tampo D70 refeito limpo)"
+  },
+  "uso": "banquetas altas a 0,62 m do centro"
+ },
+ {
+  "id": "banqueta_alta_estofada_branca",
+  "nome": "Banqueta alta estofada branca",
+  "categoria": "banqueta",
+  "L": 0.532,
+  "P": 0.524,
+  "A": 1.212,
+  "tris": 19291,
+  "arquivo": "glb/banqueta_alta_estofada_branca.glb",
+  "origem": "banqueta estofada branca.glb",
+  "frente_local": "-x (Blender; encosto em +x) - conferido pela geometria",
+  "materiais": {
+   "0": "base metal branca",
+   "1": "estofado branco"
+  },
+  "uso": "assento ~0,80 m; usar com bistrô alta"
+ }
+]

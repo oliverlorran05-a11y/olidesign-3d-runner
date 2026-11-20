@@ -1,0 +1,37 @@
+name: Generate 3D Stand (5 Agents)
+
+on:
+  workflow_dispatch:
+    inputs:
+      demand:
+        description: "Client briefing demand text"
+        required: true
+        type: string
+      reference_url:
+        description: "Approved reference image URL"
+        required: false
+        default: ""
+        type: string
+
+jobs:
+  build-3d-stand:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout runner repo
+        uses: actions/checkout@v4
+
+      - name: Install Blender & Python dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq blender python3-numpy
+          python3 -m pip install --quiet huggingface_hub
+
+      - name: Run 5-Agent 3D Pipeline
+        env:
+          ABACUS_API_KEY: ${{ secrets.ABACUS_API_KEY }}
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          DEMAND: ${{ inputs.demand }}
+          REFERENCE_URL: ${{ inputs.reference_url }}
+          BLENDER_EXE: /usr/bin/blender
+        run: python3 run_job.py
