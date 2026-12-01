@@ -6,6 +6,7 @@ from dataclasses import asdict, dataclass, field
 from typing import Dict, List, Optional
 from catalog import FurnitureCatalog
 from config import ABACUS_API_KEY, ABACUS_BASE_URL, ABACUS_MODEL, GEMINI_API_KEY
+from llm import ask_json, has_llm
 
 
 @dataclass
@@ -55,11 +56,11 @@ class IntakeReaderAgent:
         self.catalog = catalog or FurnitureCatalog()
 
     def parse(self, raw_text: str, use_llm: bool = True) -> StandBriefing:
-        if use_llm and ABACUS_API_KEY:
+        if use_llm and has_llm():
             try:
                 return self._parse_with_abacus(raw_text)
             except Exception as e:
-                print(f"[IntakeReader] Abacus fallback: {e}")
+                print(f"[IntakeReader] LLM fallback: {e}")
         if use_llm and GEMINI_API_KEY:
             try:
                 return self._parse_with_gemini(raw_text)
@@ -89,24 +90,8 @@ Client demand:
 \"\"\"{raw_text}\"\"\"
 Return ONLY valid JSON, no markdown."""
 
-        payload = json.dumps({
-            "model": ABACUS_MODEL,
-            "messages": [{"role": "user", "content": prompt}],
-            "temperature": 0.1,
-        }).encode("utf-8")
-        req = urllib.request.Request(
-            f"{ABACUS_BASE_URL}/chat/completions",
-            data=payload,
-            headers={
-                "Content-Type": "application/json",
-                "Authorization": f"Bearer {ABACUS_API_KEY}",
-            },
-        )
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-        text_out = data["choices"][0]["message"]["content"]
-        text_out = re.sub(r"^```json\s*|\s*```$", "", text_out.strip(), flags=re.MULTILINE)
-        parsed = json.loads(text_out)
+        # Claude Opus 5.5 first, Abacus as backup (see llm.py)
+        parsed = ask_json(prompt, timeout=30)
 
         furniture = [
             FurnitureRequest(

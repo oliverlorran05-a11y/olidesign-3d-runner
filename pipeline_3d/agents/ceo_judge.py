@@ -7,6 +7,7 @@ from pathlib import Path
 from typing import Dict, List
 from agents.intake_reader import StandBriefing
 from config import ABACUS_API_KEY, ABACUS_BASE_URL, ABACUS_MODEL, CEO_APPROVAL_THRESHOLD, GEMINI_API_KEY
+from llm import ask_json, has_llm
 
 
 @dataclass
@@ -64,7 +65,7 @@ class CEOJudgeAgent:
             corrections.append("Gerar todos os 4 renders de verificacao (iso, front, top, detail)")
 
         if use_llm and renders:
-            if ABACUS_API_KEY:
+            if has_llm():
                 try:
                     v_score, v_notes = self._judge_with_abacus_vision(brief, renders, reference_image=reference_image)
                     visual_score = v_score
@@ -130,24 +131,8 @@ class CEOJudgeAgent:
                 "image_url": {"url": f"data:image/png;base64,{b64}"},
             })
 
-        payload = json.dumps({
-            "model": ABACUS_MODEL,
-            "messages": [{"role": "user", "content": content}],
-            "temperature": 0.1,
-        }).encode("utf-8")
-        req = urllib.request.Request(
-            f"{ABACUS_BASE_URL}/chat/completions",
-            data=payload,
-            headers={
-                "Content-Type": "application/json",
-                "Authorization": f"Bearer {ABACUS_API_KEY}",
-            },
-        )
-        with urllib.request.urlopen(req, timeout=35) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-        text_out = data["choices"][0]["message"]["content"]
-        text_out = re.sub(r"^```json\s*|\s*```$", "", text_out.strip(), flags=re.MULTILINE)
-        parsed = json.loads(text_out)
+        # Claude Opus 5.5 first, Abacus as backup (see llm.py)
+        parsed = ask_json(content, timeout=35)
         return float(parsed.get("visual_score", 85.0)), str(parsed.get("feedback", ""))
 
     def _judge_with_gemini_vision(self, brief: StandBriefing, renders: List[Path]) -> tuple[float, str]:

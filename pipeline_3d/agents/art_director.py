@@ -5,6 +5,7 @@ from dataclasses import dataclass, field
 from typing import Dict, List, Optional
 from agents.intake_reader import StandBriefing
 from config import ABACUS_API_KEY, ABACUS_BASE_URL, ABACUS_MODEL
+from llm import ask_json, has_llm
 
 
 @dataclass
@@ -99,7 +100,7 @@ class ArtDirectorAgent:
         )
 
         # Multimodal inspection of the approved reference image if available
-        if reference_image and ABACUS_API_KEY and reference_image.startswith(("data:image", "http")):
+        if reference_image and has_llm() and reference_image.startswith(("data:image", "http")):
             try:
                 vis = self._inspect_reference_with_abacus(reference_image, joined_txt)
                 for key in ("wood_tone", "pergola", "l_bar_counter", "coffee_machines", "back_bar_shelf", "display_tv", "slat_wall"):
@@ -124,31 +125,17 @@ class ArtDirectorAgent:
         return plan
 
     def _inspect_reference_with_abacus(self, reference_image: str, context: str) -> Dict:
-        payload = json.dumps({
-            "model": ABACUS_MODEL,
-            "temperature": 0.1,
-            "messages": [{
-                "role": "user",
-                "content": [
-                    {
-                        "type": "text",
-                        "text": (
-                            f"Analyze this approved exhibition stand reference image ({context}). "
-                            "Return strict JSON booleans only: "
-                            "{\"wood_tone\": bool, \"pergola\": bool, \"l_bar_counter\": bool, "
-                            "\"coffee_machines\": bool, \"back_bar_shelf\": bool, \"display_tv\": bool, \"slat_wall\": bool}"
-                        ),
-                    },
-                    {"type": "image_url", "image_url": {"url": reference_image}},
-                ],
-            }],
-        }).encode("utf-8")
-        req = urllib.request.Request(
-            f"{ABACUS_BASE_URL}/chat/completions",
-            data=payload,
-            headers={"Content-Type": "application/json", "Authorization": f"Bearer {ABACUS_API_KEY}"},
-        )
-        with urllib.request.urlopen(req, timeout=25) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-        txt = re.sub(r"^```json\s*|\s*```$", "", data["choices"][0]["message"]["content"].strip(), flags=re.MULTILINE)
-        return json.loads(txt)
+        content = [
+                {
+                    "type": "text",
+                    "text": (
+                        f"Analyze this approved exhibition stand reference image ({context}). "
+                        "Return strict JSON booleans only: "
+                        "{\"wood_tone\": bool, \"pergola\": bool, \"l_bar_counter\": bool, "
+                        "\"coffee_machines\": bool, \"back_bar_shelf\": bool, \"display_tv\": bool, \"slat_wall\": bool}"
+                    ),
+                },
+                {"type": "image_url", "image_url": {"url": reference_image}},
+            ]
+        # Claude Opus 5.5 first, Abacus as backup (see llm.py)
+        return ask_json(content, timeout=25)

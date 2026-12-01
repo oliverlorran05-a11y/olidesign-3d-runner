@@ -25,10 +25,11 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq blender python3-numpy
-          python3 -m pip install --quiet huggingface_hub
+          python3 -m pip install --quiet huggingface_hub anthropic
 
       - name: Run 5-Agent 3D Pipeline
         env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           ABACUS_API_KEY: ${{ secrets.ABACUS_API_KEY }}
           HF_TOKEN: ${{ secrets.HF_TOKEN }}
           DEMAND: ${{ inputs.demand }}
